@@ -1,0 +1,2 @@
+# ZevoriaAi
+my own ai
